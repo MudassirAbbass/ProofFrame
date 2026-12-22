@@ -1,0 +1,14 @@
+{
+  "name": "proofframe",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Mudassir Abbas",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test.mjs"
+  }
+}
